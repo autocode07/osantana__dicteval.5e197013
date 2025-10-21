@@ -40,8 +40,6 @@ class BuiltinLanguage(LanguageSpecification):
 
 
 class Evaluator:
-    def __init__(self, language_spec):
-        self.language = language_spec()
 
     def __call__(self, expr, context=None):
         if context is None:
@@ -70,6 +68,8 @@ class Evaluator:
             return expr.format(**context)
 
         return expr
+    def __init__(self, language_spec):
+        self.language = language_spec()
 
 
 dicteval = Evaluator(BuiltinLanguage)
