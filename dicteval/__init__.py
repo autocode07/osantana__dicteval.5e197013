@@ -9,10 +9,6 @@ class LanguageSpecification:
     def __getitem__(self, item):
         if not item:
             item = "nop"
-        try:
-            return getattr(self, f"function_{item}")
-        except AttributeError:
-            raise FunctionNotFound(f"Function {item} not found.")
 
 
 class BuiltinLanguage(LanguageSpecification):
