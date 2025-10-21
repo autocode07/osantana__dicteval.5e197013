@@ -36,6 +36,7 @@ class BuiltinLanguage(LanguageSpecification):
         return functools.reduce(operator.mul, (evaluator(v, context) for v in value))
 
     def function_all(self, value, evaluator, context):
+        """TODO: Implement this function"""
         return all(evaluator(v, context) for v in value)
 
 
