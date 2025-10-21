@@ -17,8 +17,8 @@ class LanguageSpecification:
 
 class BuiltinLanguage(LanguageSpecification):
     def function_eq(self, value, evaluator, context):
-        value = [evaluator(v, context) for v in value]
-        return not value or value.count(value[0]) == len(value)
+        """TODO: Implement this function"""
+        pass
 
     def function_neq(self, value, evaluator, context):
         return not self.function_eq(value, evaluator, context)
