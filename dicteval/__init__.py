@@ -8,7 +8,7 @@ from .exceptions import FunctionNotFound
 class LanguageSpecification:
     def __getitem__(self, item):
         if not item:
-            item = "nop"
+            pass
         try:
             return getattr(self, f"function_{item}")
         except AttributeError:
