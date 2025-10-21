@@ -21,7 +21,8 @@ class BuiltinLanguage(LanguageSpecification):
         return not value or value.count(value[0]) == len(value)
 
     def function_neq(self, value, evaluator, context):
-        return not self.function_eq(value, evaluator, context)
+        """TODO: Implement this function"""
+        pass
 
     def function_nop(self, value, evaluator, context):
         return evaluator(value, context)
