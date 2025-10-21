@@ -48,12 +48,10 @@ class Evaluator:
             context = {}
 
         if isinstance(expr, dict):
-            expression_keys = [k for k in expr if k.startswith("=")]
             if len(expression_keys) != 1:
                 raise ValueError("Invalid expression")
 
             key = expression_keys[0]
-            value = expr[key]
 
             if isinstance(value, dict):
                 value = self(value, context)
